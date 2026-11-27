@@ -1,0 +1,28 @@
+{
+	"fc_options_menu_title" : "Fading Contour",
+	"fc_options_menu_desc"  : "Alterar as configurações de desvanecimento do contorno",
+
+	"fc_options_fade_from_title" : "Período de desvanecimento",
+	"fc_options_fade_from_desc"  : "Quando o processo de desvanecimento começa, em relação à duração da marcação",
+
+	"fc_options_fade_method_title" : "Velocidade de desvanecimento",
+	"fc_options_fade_method_desc"  : "",
+	"fc_options_fade_method_multi_a" : "Linear",
+	"fc_options_fade_method_multi_b" : "Raiz quadrada",
+
+	"fc_options_override_hvt_basic_title" : "Substituir cor do HVT básico",
+	"fc_options_override_hvt_basic_desc" : "Define uma cor de contorno personalizada para inimigos marcados por jogadores com a habilidade High Value Target básica.",
+
+	"fc_options_override_hvt_aced_title" : "Substituir cor do HVT aced",
+	"fc_options_override_hvt_aced_desc" : "Define uma cor de contorno personalizada para inimigos marcados por jogadores com a habilidade High Value Target aced.\nA cor mudará dependendo da distância para mostrar se o bônus de dano está disponível",
+
+	"fc_options_h_title" : "Matiz",
+	"fc_options_h_desc" : "",
+	"fc_options_s_title" : "Saturação",
+	"fc_options_s_desc" : "",
+	"fc_options_v_title" : "Valor",
+	"fc_options_v_desc" : "",
+
+	"fc_options_test_contour_title" : "Testar como o desvanecimento do contorno será exibido",
+	"fc_options_test_contour_desc" : "Este recurso funciona apenas quando chamado a partir do menu principal."
+}
